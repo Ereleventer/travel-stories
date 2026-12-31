@@ -154,10 +154,19 @@
       });
   
       storyHero.innerHTML = `
+      <div class="story-hero-top">
         <span class="badge">${story.flag} ${story.dates} · ${story.year}</span>
-        <h1>סיפור דרך — ${story.country}</h1>
-        <p class="lead">${story.excerpt}</p>
-      `;
+        <button type="button" class="back-story-btn" id="heroBackBtn">← חזרה לכל המדינות</button>
+      </div>
+      <h1>סיפור דרך — ${story.country}</h1>
+      <p class="lead">${story.excerpt}</p>
+    `;
+
+    document.getElementById("heroBackBtn")?.addEventListener("click", () => {
+      renderHome();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
   
       renderStorySections("");
       window.scrollTo({ top: 0, behavior: "smooth" });
