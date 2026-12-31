@@ -6,12 +6,16 @@
   <title>סיפורי דרך — יומן מסע</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=David+Libre:wght@500;700&family=Heebo:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=David+Libre:wght@500;700&family=Heebo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-  <div class="ambient-bg" aria-hidden="true"></div>
+  <div class="ambient-layer" aria-hidden="true">
+    <span class="blob blob-coral"></span>
+    <span class="blob blob-sky"></span>
+    <span class="blob blob-sun"></span>
+  </div>
 
   <div class="app-shell">
     <div class="drawer-backdrop hidden" id="drawerBackdrop"></div>
@@ -66,10 +70,13 @@
       <main id="top">
         <section class="home-view" id="homeView">
           <div class="hero-card reveal">
-            <p class="eyebrow">ALON’S TRAVEL ARCHIVE · RTL</p>
+            <div class="hero-meta-row">
+              <p class="eyebrow">ALON’S TRAVEL JOURNAL</p>
+              <span class="hero-chip">מהדורת 2025–2026</span>
+            </div>
             <h1>סיפורי דרך מהעולם</h1>
             <p class="lead">
-              יומן טיולים מעוצב לשכונות, אוכל רחוב, המלצות כנות וטיפים של אלופים — מותאם למחשב ולטלפון.
+              מדריכים כנים, שכונות, אוכל רחוב וטיפים של אלופים — בעיצוב מגזיני מואר שנוח לקרוא במחשב ובטלפון.
             </p>
           </div>
           <div class="cards-grid" id="storiesGrid"></div>
