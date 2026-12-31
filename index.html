@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>סיפורי דרך — יומן מסע</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=David+Libre:wght@500;700&family=Heebo:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <div class="drawer-backdrop hidden" id="drawerBackdrop"></div>
+
+    <!-- Persistent Side Menu (Desktop) / Slide-over Drawer (Mobile) -->
+    <aside class="side-menu" id="sideMenu" aria-label="תפריט ניווט">
+      <div class="side-menu-top">
+        <a href="#top" class="brand" id="brandLink">
+          <span class="brand-mark">🧭</span>
+          <span>
+            <strong>סיפורי דרך</strong>
+            <small>היומן של אלון</small>
+          </span>
+        </a>
+        <button class="icon-btn mobile-only" id="closeDrawerBtn" aria-label="סגור תפריט">✕</button>
+      </div>
+
+      <div class="menu-group">
+        <button class="menu-item active" id="navHomeBtn">
+          <span>🏠</span>
+          <span>כל המדינות</span>
+        </button>
+      </div>
+
+      <div class="menu-group">
+        <div class="menu-label">יעדים</div>
+        <div class="trip-list" id="countriesNav"></div>
+      </div>
+
+      <div class="menu-group hidden" id="chapterMenuGroup">
+        <div class="menu-label">פרקים בטיול</div>
+        <div class="search-wrap">
+          <input
+            type="search"
+            id="storySearch"
+            placeholder="חיפוש: מאצ׳ה, רכבת, טקס פרי..."
+            aria-label="חיפוש בסיפור"
+          />
+        </div>
+        <ul class="toc-list" id="tocList"></ul>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="main-column">
+      <header class="mobile-topbar">
+        <button class="icon-btn" id="openDrawerBtn" aria-label="פתח תפריט">☰</button>
+        <span class="mobile-title" id="mobileTitle">סיפורי דרך</span>
+        <button class="icon-btn" id="mobileTopBtn" aria-label="למעלה">↑</button>
+      </header>
+
+      <main id="top">
+        <section class="home-view" id="homeView">
+          <div class="hero-card reveal">
+            <p class="eyebrow">ALON’S TRAVEL ARCHIVE · RTL</p>
+            <h1>סיפורי דרך מהעולם</h1>
+            <p class="lead">
+              יומן טיולים מעוצב לשכונות, אוכל רחוב, המלצות כנות וטיפים של אלופים — מותאם למחשב ולטלפון.
+            </p>
+          </div>
+          <div class="cards-grid" id="storiesGrid"></div>
+        </section>
+
+        <article class="story-view hidden" id="storyView">
+          <div class="story-hero reveal" id="storyHero"></div>
+          <div class="story-content" id="storyContent"></div>
+        </article>
+      </main>
+
+      <footer class="site-footer">
+        <span>GitHub Pages · סיפורי דרך של אלון</span>
+        <button class="link-btn" id="scrollTopBtn">חזרה למעלה ↑</button>
+      </footer>
+    </div>
+  </div>
+
+  <script src="manifest.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
